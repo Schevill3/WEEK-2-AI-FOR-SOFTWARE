@@ -1,17 +1,57 @@
-# 🌊 BlueVision: AI for Marine Life Protection
-*Harnessing Artificial Intelligence to safeguard marine ecosystems — inspired by UN SDG 14: Life Below Water.*
+# 🔵 Blue Vision
 
-## 🧠 Project Overview
-BlueVision is an AI-driven solution that uses machine learning and computer vision to detect marine pollution, coral bleaching, and ocean health risks in real time.
+## 📌 Overview
 
-## 📸 Project Demo Screenshots
+Blue Vision is a concept-driven project exploring future-oriented thinking around technology, society, and innovation. It focuses on how emerging systems can shape human development, social structures, and digital transformation.
 
-### 1. Coral Detection Map (AI Demo)
-![Coral Detection Demo](./demo_screenshots/coral_detection_demo.png)
+This project reflects my interest in combining social science perspectives with technological evolution.
 
-### 2. Marine Pollution Heatmap
-![Pollution Map Demo](./demo_screenshots/pollution_map_demo.png)
+---
 
-## 🗣️ Author
-**Schevill Lynder**  
-🔗 GitHub: [Schevill3](https://github.com/Schevill3)
+## 🎯 Purpose
+
+The goal of Blue Vision is to:
+
+* Explore future possibilities in technology and society
+* Connect social impact thinking with innovation trends
+* Develop structured thinking around long-term change
+* Build a foundation for tech-for-good perspectives
+
+---
+
+## 🛠️ Focus Areas
+
+* Social innovation
+* Future studies
+* Technology and society
+* Concept development
+
+---
+
+## 🧠 Key Ideas Explored
+
+* How technology influences human behavior and society
+* Digital transformation in developing contexts
+* Ethical considerations of emerging technologies
+* AI and its role in future development
+
+---
+
+## 📚 What I Learned
+
+* Structuring conceptual and analytical ideas
+* Connecting sociology with technology thinking
+* Writing and organizing future-focused analysis
+
+---
+
+## 🔮 Future Improvements
+
+* Turn into a visual dashboard or presentation site
+* Add case studies or real-world examples
+* Expand into AI + policy analysis project
+
+---
+
+
+
